@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Tic Tac Toe</h1>
+      </header>
+
+      <section class="controls">
+        <div class="player-input">
+          <input
+            type="text"
+            id="player1"
+            placeholder="Player 1 Name"
+          />
+          <input
+            type="text"
+            id="player2"
+            placeholder="Player 2 Name"
+          />
+        </div>
+        <button id="start-btn">Start / Restart Game</button>
+      </section>
+
+      <h2 id="message">Press Start to Play!</h2>
+
+      <div class="game-board" id="game-board"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
